@@ -6,7 +6,7 @@ public class IntroSequence : MonoBehaviour
 {
     public TMP_Text introText;
     public CameraIntroZoom cameraZoom;
-    [TextArea] public string message = "GRAB THE KEY\nAND RETURN TO THE START\nTO EXIT";
+    [TextArea] public string message = "GRAB THE PURPLE KEY\nAND RETURN TO THE START\nTO EXIT";
     public float secondsPerLetter = 0.07f;
     public float holdAfterTyping = 1.5f;
     public float startDelay = 0.5f;
