@@ -6,8 +6,8 @@ public class IntroSequence : MonoBehaviour
 {
     public TMP_Text introText;
     public CameraIntroZoom cameraZoom;
-    [TextArea] public string message = "GRAB THE PURPLE KEY\nAND RETURN TO THE START\nTO EXIT";
-    public float secondsPerLetter = 0.07f;
+    [TextArea] public string message = "GRAB THE PURPLE KEY AND RETURN TO THE START TO EXIT\nUSE THE ARROW KEYS TO MOVE AND COLLECT OXYGEN TO SURVIVE ALONG THE WAY\nRED ARROWS FLIP GRAVITY";
+    public float secondsPerLetter = 0.04f;
     public float holdAfterTyping = 1.5f;
     public float startDelay = 0.5f;
     public AudioSource blip;
